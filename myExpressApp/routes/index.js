@@ -1,0 +1,29 @@
+var express = require('express');
+var router = express.Router();
+
+/* GET home page. */
+router.get('/', function(req, res, next) {
+  res.render('index', { title: 'Hatred' });
+});
+
+router.get('/login', function(req, res, next) {
+  res.render('login', { title: 'Log in' });
+});
+
+router.get('/signup', function(req, res, next) {
+  res.render('signup', { title: 'Sign Up' });
+});
+
+router.get('/profile', function(req, res, next) {
+  res.render('profile', { title: 'Profile' });
+});
+
+router.get('/roster', function(req, res, next) {
+  res.render('roster', { title: 'Roster' });
+});
+
+router.get('/settings', function(req, res, next) {
+  res.render('settings', { title: 'Settings' });
+});
+
+module.exports = router;
