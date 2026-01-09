@@ -10,6 +10,11 @@ router.get('/login', function(req, res, next) {
   res.render('login', { title: 'Log in' });
 });
 
+router.post('/log_in', function(req, res, next) {
+  res.send("Name: " + req.body.username)
+  console.log("GotName")
+});
+
 router.get('/signup', function(req, res, next) {
   res.render('signup', { title: 'Sign Up' });
 });
